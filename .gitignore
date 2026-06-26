@@ -1,0 +1,7 @@
+.build
+.xcodebuild
+.DS_Store
+.claude
+.vscode
+.swiftpm
+.env*
